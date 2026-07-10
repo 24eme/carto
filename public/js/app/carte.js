@@ -2,7 +2,7 @@ const { onMounted } = Vue
 
 export default {
   name: "Carte",
-  props: ["id"],
+  props: ["id", "height", "width"],
   setup(props) {
     onMounted(() => {
       const etages = {
@@ -28,6 +28,6 @@ export default {
     })
   },
   template: `
-    <div :id="id" style="height: 100dvh; width: 100dvw"></div>
+    <div :id="id" :style="{ height: height, width: width }"></div>
   `
 }
