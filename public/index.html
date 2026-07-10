@@ -16,17 +16,6 @@
 
         <script src="/js/leaflet/leaflet.1.9.4.js"></script>
         <script src="/js/vue/vue.global.3.5.39.js"></script>
-        <script type="module">
-          const { createApp, ref } = Vue
-          import Carte from "./js/vue/carte.js";
-
-          const app = createApp({
-            components: { Carte, },
-            setup() {
-                const message = ref('Hello vue!')
-                return { message }
-            }
-          }).mount('#app')
-        </script>
+        <script type="module" src="/js/app/main.js"></script>
     </body>
 </html>
