@@ -13,6 +13,6 @@ export default {
     })
   },
   template: `
-    <div :id="id" style="height: 50vh; width: 50%"></div>
+    <div :id="id" style="height: 100dvh; width: 100dvw"></div>
   `
 }
