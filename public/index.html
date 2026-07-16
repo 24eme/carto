@@ -11,13 +11,12 @@
     </head>
     <body>
         <div id="app">
-          <div>
-            <Carte id="carte" height="100dvh" width="100%"></Carte>
-          </div>
+            <router-view></router-view>
         </div>
 
         <script src="/js/leaflet/leaflet.1.9.4.js"></script>
         <script src="/js/vue/vue.global.3.5.39.js"></script>
+        <script src="/js/vueRouter/vueRouter.global.4.6.4.js"></script>
         <script type="module" src="/js/app/main.js"></script>
     </body>
 </html>
